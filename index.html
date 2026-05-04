@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fromage Minimal - Премиальные сыры</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">Fromage Minimal</div>
+                <nav>
+                    <ul>
+                        <li><a href="#">Главная</a></li>
+                        <li><a href="#catalog">Каталог</a></li>
+                        <li><a href="#about">О нас</a></li>
+                        <li><a href="#contact">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="cart-btn" id="cartBtn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count" id="cartCount">0</span>
+                    </button>
+                    <button class="btn btn-secondary" id="themeToggle">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Минимализм в каждой детали, совершенство в каждом вкусе</h1>
+            <p>Отборные сыры с акцентом на чистоту вкуса и качество ингредиентов.</p>
+            <button class="btn btn-primary" id="exploreBtn">Исследовать каталог</button>
+        </div>
+    </section>
+
+    <section class="products" id="catalog">
+        <div class="container">
+            <h2 class="section-title">Коллекция сыров</h2>
+            
+            <div class="products-filter" id="productsFilter">
+                <button class="filter-btn active" data-filter="all">Все</button>
+                <button class="filter-btn" data-filter="soft">Мягкие</button>
+                <button class="filter-btn" data-filter="hard">Твердые</button>
+                <button class="filter-btn" data-filter="blue">С плесенью</button>
+            </div>
+            
+            <div class="products-grid" id="productsGrid">
+                <div class="product-card" data-category="soft">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                        <span class="product-badge">Популярный</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Французский Бри</h3>
+                        <p class="product-description">Мягкий сыр с белой плесневой корочкой и нежным сливочным вкусом.</p>
+                        <div class="product-price">2 450 ₽/кг</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-id="1">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="hard">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                        <span class="product-badge">Новинка</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Итальянский Пармезан</h3>
+                        <p class="product-description">Твердый зернистый сыр с насыщенным солоноватым вкусом.</p>
+                        <div class="product-price">3 200 ₽/кг</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-id="2">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="hard">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Голландская Гауда</h3>
+                        <p class="product-description">Полутвердый сыр с ореховым привкусом и плотной текстурой.</p>
+                        <div class="product-price">1 850 ₽/кг</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-id="3">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="blue">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                        <span class="product-badge">Акция</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Французский Рокфор</h3>
+                        <p class="product-description">Сыр с голубой плесенью и острым пикантным вкусом.</p>
+                        <div class="product-price">2 750 ₽/кг</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-id="4">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="soft">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Итальянская Моцарелла</h3>
+                        <p class="product-description">Свежий сыр с нежной текстурой и мягким молочным вкусом.</p>
+                        <div class="product-price">1 650 ₽/кг</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-id="5">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="hard">
+                    <div class="product-image">
+                        <i class="fas fa-cheese"></i>
+                        <span class="product-badge">Премиум</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Швейцарский Эмменталь</h3>
+                        <p class="product-description">Твердый сыр с крупными дырками и сладковатым ореховым вкусом.</p>
+                        <div class="product-price">2 950 ₽/кг</div>
+                        <div class="product-actions">
+                            <button class="btn-add-to-cart" data-id="6">В корзину</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Философия минимализма</h2>
+                    <p>Мы верим, что истинное качество не требует излишеств. Наши сыры отбираются с акцентом на чистоту вкуса и натуральность ингредиентов.</p>
+                    <p>Каждый продукт в нашей коллекции — это результат тщательного отбора и уважения к традициям сыроварения.</p>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-store"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Fromage Minimal</h3>
+                    <p>Премиальные сыры в минималистичном подходе.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3 id="contact">Контакты</h3>
+                    <ul>
+                        <li>Ростов-на-Дону, ул. Социалистическая, 141</li>
+                        <li>+7 (777) 777-77-77</li>
+                        <li>FromageMinimal@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Fromage Minimal. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast">Товар добавлен в корзину!</div>
+
+    <div class="modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Корзина</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div id="cartItems">
+                <p>Корзина пуста</p>
+            </div>
+            <div style="margin-top: 20px;">
+                <button class="btn btn-primary" id="checkoutBtn">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
